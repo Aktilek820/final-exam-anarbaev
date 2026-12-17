@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KolHome Karakol – Guest House Bookings</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>KolHome Karakol</h1>
+  <p>One clear booking list for the family guest house.</p>
+</header>
+<main>
+  <section>
+    <h2>New booking</h2>
+    <form id="form" novalidate>
+      <label for="guest">Guest name</label>
+      <input id="guest" maxlength="60" autocomplete="off">
+      <label for="room">Room</label>
+      <select id="room"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+      <label for="check_in">Check-in date</label>
+      <input id="check_in" type="date">
+      <label for="nights">Nights</label>
+      <input id="nights" type="number" min="1" step="1" value="1">
+      <label for="guests">Guests</label>
+      <input id="guests" type="number" min="1" step="1" value="1">
+      <p id="preview"></p>
+      <button id="save">Save booking</button>
+      <p id="message" role="status"></p>
+    </form>
+  </section>
+  <section>
+    <h2>Bookings</h2>
+    <p id="total"></p>
+    <p id="state" role="status">Loading bookings…</p>
+    <ul id="list"></ul>
+  </section>
+</main>
+<footer>KolHome Karakol, made by Aktilek Anarbaev</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
